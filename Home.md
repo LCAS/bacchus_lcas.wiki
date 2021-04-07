@@ -1,3 +1,3 @@
 Welcome to the bacchus_lcas wiki!
 
-* (Installation)[]
+* [Installation](https://github.com/LCAS/bacchus_lcas/wiki/Installation)
