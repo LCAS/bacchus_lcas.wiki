@@ -6,7 +6,7 @@ sudo apt-get install -y python3-vcstool python-catkin-tools
 ## 1 - Creating local workspace
 
 ```bash
-mkdir -p ~/catkin_ws/src
+mkdir -p ~/catkin_ws/
 ```
 
 ## 2 - Getting the code
@@ -14,12 +14,11 @@ mkdir -p ~/catkin_ws/src
 ### From source (recommended)
 
 ```bash
-cd ~/catkin_ws/src
-git clone https://github.com/LCAS/bacchus_lcas.git
+cd ~/catkin_ws/
+git clone https://github.com/LCAS/bacchus_lcas.git src
 vcs import --input https://raw.githubusercontent.com/RobotnikAutomation/rbsherpa_sim/melodic-master/doc/rbsherpa_sim.repos  # Obtain the Robotnik modules
-rosdep install --from-paths . --ignore-src -y
+rosdep install --from-paths src --ignore-src -y
 sudo dpkg -i rbsherpa_common/libraries/*  # install the controllers, robotnik_msgs and components
-cd ..
 catkin build  # compile the workspace
 ```
 
