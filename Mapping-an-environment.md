@@ -1,4 +1,4 @@
-### Mapping an environment
+## Mapping an environment
 
 If you want to perform a mapping task in a simulation or in a real environment, you can use the `gmapping` package by passing the correct parameters. This can be achieved in the following order:
 
