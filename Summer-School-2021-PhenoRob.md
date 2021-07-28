@@ -35,9 +35,17 @@ Then, to access the virtual desktop, go to a web browser, type `localhost:6080` 
 
 
 # List of SLAM frameworks to use:
-- 2D lidar: Hector SLAM
+- Hector SLAM (2D lidar):
+
+`Kohlbrecher, S., Von Stryk, O., Meyer, J. and Klingauf, U., 2011, November. A flexible and scalable SLAM system with full 3D motion estimation. In 2011 IEEE international symposium on safety, security, and rescue robotics (pp. 155-160). IEEE.`
+
 - 3D lidar: LIO-SAM
+
+`Shan, T., Englot, B., Meyers, D., Wang, W., Ratti, C. and Rus, D., 2020, October. Lio-sam: Tightly-coupled lidar inertial odometry via smoothing and mapping. In 2020 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) (pp. 5135-5142). IEEE.`
+
 - RGB-D: RTAB-SLAM
+
+
 
 # Paremeters:
 HECTOR
