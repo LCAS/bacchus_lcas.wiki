@@ -1,3 +1,12 @@
+# Pre-set up:
+The only requirement to launch our system is to have docker installed. To do so following the next steps:
+`curl -fsSL https://get.docker.com -o get-docker.sh`
+`sudo sh test-docker.sh`
+
+To verify that Docker is installed correctly, run the `hello-world` image:
+`sudo docker run hello-world`
+This command downloads a test image and runs it in a container. When the container runs, it prints an informational message and exits.
+
 # List of SLAM frameworks to use:
 - 2D lidar: Hector SLAM
 - 3D lidar: LIO-SAM
