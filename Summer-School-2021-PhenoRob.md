@@ -25,14 +25,9 @@ https://github.com/LCAS/bacchus_lcas/tree/summer_school_2021
 
 ### Run the Docker image and access the virtual desktop
 To run the image execute the following command:
-`sudo docker run -p 6080:6080  lcasuol/bacchus_gazebo`
+`sudo docker run --name phenorob -p 6080:6080  lcasuol/bacchus_gazebo`
 
-To access the virtual desktop:
-1- Go to a web browsrt and type
-`localhost:6080`
-
-2- Ci
-
+To access the virtual desktop go to a web browser, type `localhost:6080` and then click on 
 
 
 # List of SLAM frameworks to use:
