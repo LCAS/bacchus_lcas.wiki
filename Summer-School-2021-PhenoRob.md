@@ -1,5 +1,5 @@
 # Setting up:
-###  1 - Getting docker
+###  1 - Install docker
 The only requirement to launch our system is to have docker installed. To do so follow the next 2 steps:
 
 `curl -fsSL https://get.docker.com -o get-docker.sh`
@@ -37,29 +37,44 @@ Then, to access the virtual desktop, go to a web browser, type `localhost:6080` 
 # List of SLAM frameworks used:
 - Hector SLAM [2D lidar]: (http://wiki.ros.org/hector_mapping)  
 
-Reference: `Kohlbrecher, S., Von Stryk, O., Meyer, J. and Klingauf, U., 2011, November. A flexible and scalable SLAM system with full 3D motion estimation. In 2011 IEEE international symposium on safety, security, and rescue robotics (pp. 155-160). IEEE.`
+_Kohlbrecher, S., Von Stryk, O., Meyer, J. and Klingauf, U., 2011, November. A flexible and scalable SLAM system with full 3D motion estimation. In 2011 IEEE international symposium on safety, security, and rescue robotics (pp. 155-160). IEEE._
 
-- 3D lidar: LIO-SAM
+- LIO-SAM [3D lidar]: (https://github.com/TixiaoShan/LIO-SAM)
 
-`Shan, T., Englot, B., Meyers, D., Wang, W., Ratti, C. and Rus, D., 2020, October. Lio-sam: Tightly-coupled lidar inertial odometry via smoothing and mapping. In 2020 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) (pp. 5135-5142). IEEE.`
+_Shan, T., Englot, B., Meyers, D., Wang, W., Ratti, C. and Rus, D., 2020, October. Lio-sam: Tightly-coupled lidar inertial odometry via smoothing and mapping. In 2020 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) (pp. 5135-5142). IEEE._
 
-- RGB-D: RTAB-SLAM
+- RTAB-SLAM [RGB-D]: (http://wiki.ros.org/rtabmap_ros)
 
+_Labbé, M. and Michaud, F., 2019. RTAB‐Map as an open‐source lidar and visual simultaneous localization and mapping library for large‐scale and long‐term online operation. Journal of Field Robotics, 36(2), pp.416-446._
 
 # Activities:
 ## 1 - Mapping with all 3 SLAM frameworks
 
 ### 1.1 - Hector SLAM
+`roslaunch bacchus_slam hector_slam.launch`
+
+Parameters to tune:
+* a
+* b
 
 ### 1.2 - LIO-SAM
+`roslaunch bacchus_slam lio_slam.launch`
+
+Parameters to tune:
+* a
+* b
 
 ### 1.3 - RTAB-SLAM
+`roslaunch bacchus_slam rtabmap_slam.launch`
 
+Parameters to tune:
+* a
+* b
 
 ## 2 - Localising with a built map
 
 ### 2.1 - Using the same plant stage
-
+> sdwfasdfasdf
 ### 2.2 - Using a different plant stage
  
 ### REMOVE: List of experiments:
