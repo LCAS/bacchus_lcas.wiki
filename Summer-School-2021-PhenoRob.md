@@ -1,13 +1,39 @@
-# Pre-set up:
-The only requirement to launch our system is to have docker installed. To do so following the next steps:
+# Setting up:
+###  Getting docker
+The only requirement to launch our system is to have docker installed. To do so follow the next 2 steps:
 
 `curl -fsSL https://get.docker.com -o get-docker.sh`
 
 `sudo sh test-docker.sh`
 
-To verify that Docker is installed correctly, run the `hello-world` image:
+
+To verify that Docker is installed correctly, run the `hello-world` image with:
+
 `sudo docker run hello-world`
+
 This command downloads a test image and runs it in a container. When the container runs, it prints an informational message and exits.
+
+### Get our Docker image
+Everything that is required to run our system including all dependencies is contained in our Docker image. 
+In order to get it, run the following command: (9GB free required)
+ 
+`sudo docker pull lcasuol/bacchus_gazebo`
+
+NOTE: If you are interested in the future to get the source code, please check:
+https://github.com/LCAS/bacchus_lcas/tree/summer_school_2021
+
+
+### Run the Docker image and access the virtual desktop
+To run the image execute the following command:
+`sudo docker run -p 6080:6080  lcasuol/bacchus_gazebo`
+
+To access the virtual desktop:
+1- Go to a web browsrt and type
+`localhost:6080`
+
+2- Ci
+
+
 
 # List of SLAM frameworks to use:
 - 2D lidar: Hector SLAM
