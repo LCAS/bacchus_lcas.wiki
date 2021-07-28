@@ -34,10 +34,10 @@ Then, to access the virtual desktop, go to a web browser, type `localhost:6080` 
 
 
 
-# List of SLAM frameworks to use:
-- Hector SLAM (2D lidar):
+# List of SLAM frameworks used:
+- Hector SLAM [2D lidar]: (http://wiki.ros.org/hector_mapping)  
 
-`Kohlbrecher, S., Von Stryk, O., Meyer, J. and Klingauf, U., 2011, November. A flexible and scalable SLAM system with full 3D motion estimation. In 2011 IEEE international symposium on safety, security, and rescue robotics (pp. 155-160). IEEE.`
+Reference: `Kohlbrecher, S., Von Stryk, O., Meyer, J. and Klingauf, U., 2011, November. A flexible and scalable SLAM system with full 3D motion estimation. In 2011 IEEE international symposium on safety, security, and rescue robotics (pp. 155-160). IEEE.`
 
 - 3D lidar: LIO-SAM
 
@@ -46,15 +46,23 @@ Then, to access the virtual desktop, go to a web browser, type `localhost:6080` 
 - RGB-D: RTAB-SLAM
 
 
+# Activities:
+## 1 - Mapping with all 3 SLAM frameworks
 
-# Paremeters:
-HECTOR
+### 1.1 - Hector SLAM
 
-LIO-SAM
+### 1.2 - LIO-SAM
 
-RTAB-SLAM
+### 1.3 - RTAB-SLAM
 
-# List of experiments:
+
+## 2 - Localising with a built map
+
+### 2.1 - Using the same plant stage
+
+### 2.2 - Using a different plant stage
+ 
+### REMOVE: List of experiments:
 
 - mapping with all the SLAM system and tuning them with the parameters specified in the previous section. 
 
@@ -62,8 +70,8 @@ RTAB-SLAM
 
 - mapping and then localisation with RTAB/hector between two different plant stages: to show the consequences of temporal changes in the structure of the environment. 
 
-# Navigation:
-regarding navigation, we can make the robot move with teleoporation as the activbity will be more engaging in that way. 
+# REMOVE: Navigation:
+regarding navigation, we can make the robot move with teleoperation as the activity will be more engaging in that way. 
  
 Since we have the move_base ready, we can also give the possibiliy to make the robot move autonomusly between a set of predefined poses.
 
