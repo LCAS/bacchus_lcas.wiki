@@ -5,5 +5,5 @@
 * [Mapping](https://github.com/LCAS/bacchus_lcas/wiki/Mapping-an-environment)
 
 
-### Summer School
-#### Phenorob 2021
+## Workshops
+#### Phenorob Summer School 2021
