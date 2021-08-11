@@ -59,10 +59,18 @@ Parameters to tune:
 
 ### 1.2 - LIO-SAM
 `roslaunch bacchus_slam lio_slam.launch`
+ 
+ LIO-SAM parameters could be found in <catkin_ws>/src/liosam/config/params.yaml 
 
-Parameters to tune:
-* a
-* b
+Parameters to tune are the loop closure params:
+* a) loopClosureEnableFlag [Default: true]
+* b) loopClosureFrequency [Default: 1.0, Hz]
+* c) surroundingKeyframeSize [Default: 50] 
+* d) historyKeyframeSearchRadius [Default: 15.0, meters]
+* e) historyKeyframeSearchTimeDiff [Default: 30.0, seconds]
+* f) historyKeyframeSearchNum [Default: 25]
+* g) historyKeyframeFitnessScore [Default: 0.3]
+
 
 ### 1.3 - RTAB-SLAM
 `roslaunch bacchus_slam rtabmap_slam.launch`
