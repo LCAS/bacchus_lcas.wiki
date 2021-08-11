@@ -90,6 +90,8 @@ Parameters to tune are the loop closure params:
 
 
 ## 2 - Localising with a built map
+* a) Hector SLAM: `roslaunch bacchus_slam hector_localization.launch`
+* b) RTAB-SLAM: `roslaunch bacchus_slam rtabmap_slam.launch localization:=true`
 
 ### 2.1 - Using the same plant stage
 > sdwfasdfasdf
