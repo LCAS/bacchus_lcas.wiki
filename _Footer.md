@@ -1,1 +1,0 @@
-<img src="./etc/images/bacchus_logo.png" align="left" width="150" />
