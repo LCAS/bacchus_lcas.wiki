@@ -1,6 +1,6 @@
-## Phenorob Summer school 2021
-* [Setting up](https://github.com/LCAS/bacchus_lcas/wiki/Installation)
+### BACCHUS
+* [Setting up]
 
 
-## Phenorob Summer school 2021
-* [Setting up](https://github.com/LCAS/bacchus_lcas/wiki/Installation)
+### Summer School
+#### Phenorob 2021
