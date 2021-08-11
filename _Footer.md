@@ -1,1 +1,0 @@
-![](https://github.com/LCAS/bacchus_lcas/blob/summer_school_2021/etc/images/access_virtual_desktop.png)
