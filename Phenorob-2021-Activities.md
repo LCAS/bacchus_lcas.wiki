@@ -25,6 +25,13 @@ Hector SLAM parameters can be changed in `/bacchus_lcas/bacchus_slam/launc/hecto
 * c) laser_z_min_value [Default: -1.0]: The minimum height [m] relative to the laser scanner frame for laser scan endpoints to be used by the system. Scan endpoints lower than this value are ignored.
 * d) laser_z_max_value [Default: 1.0]: The maximum height [m] relative to the laser scanner frame for laser scan endpoints to be used by the system. Scan endpoints higher than this value are ignored.
 
+**Saving the map**
+In order to save the 2d occupancy map created, we can call the following command in a new terminal:
+
+`rosrun map_server map_saver -f  <map_file_name>`
+
+NOTE: the map will be saved in the location where the command is run (unless the path is specified in the <map_file_name>)
+
 
 ### 1.2 - LIO-SAM
 `roslaunch bacchus_slam lio_slam.launch`
