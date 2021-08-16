@@ -53,18 +53,9 @@ Parameters to tune are the loop closure params:
 `roslaunch bacchus_slam rtabmap_slam.launch`
 
  RTAB-MAP has around 460 params that could be tuned, the full list could be found [here](https://github.com/introlab/rtabmap/blob/master/corelib/include/rtabmap/core/Parameters.h). However, due to time brevity, we will be experimenting with the following parameters: 
-* a) Optimizer_Strategy [Default: 2, Graph optimization strategy: 0=TORO, 1=g2o, 2=GTSAM and 3=Ceres.]
-* b) Optimizer_Iterations [Default: 20, Optimization iterations. ]
-* c) Optimizer_Epsilon [Default: 0.001, Stop optimizing when the error improvement is less than this value.]
-* d) Reg_Strategy [Default: 1, Loop closure transformation: 0=Visual, 1=ICP, 2=Visual+ICP]
-* e) Reg_Force3DoF [Default: true, Force 3 degrees-of-freedom transform (3Dof: x,y and yaw). Parameters z, roll and pitch will be set to 0.]
-* f) Odom_Strategy [Default: 0, 0=Frame-to-Map (F2M) 1=Frame-to-Frame (F2F) 2=Fovis 3=viso2 4=DVO-SLAM 5=ORB_SLAM2 6=OKVIS 7=LOAM 8=MSCKF_VIO 9=VINS-Fusion.]
-* g) Icp_CorrespondenceRatio [Default: 0.3, Ratio of matching correspondences to accept the transform.]
-* h) Vis_MinInliers [Default: 15, 3D visual words minimum inliers to accept loop closure.]
-* i) Vis_InlierDistance [Default: 0.1, 3D visual words correspondence distance]
-* j) GridGlobal_MinSize [Default: 20, Minimum map size (m).]
-* k) RGBD_ProximityBySpace [Default: true, Local loop closure detection (using estimated position) with locations in WM.]
-
+* a) Reg/Strategy [Default: 1, Loop closure transformation: 0=Visual, 1=ICP, 2=Visual+ICP]
+* b) Reg/Force3DoF [Default: true, Force 3 degrees-of-freedom transform (3Dof: x,y and yaw). Parameters z, roll and pitch will be set to 0.]
+* c) GridGlobal/MinSize [Default: 20, Minimum map size (m).]
 
 ## 2 - Localising with a built map
 * a) AMCL: `roslaunch bacchus_slam amcl_localization.launch`
