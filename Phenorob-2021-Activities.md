@@ -58,22 +58,43 @@ Parameters to tune are the loop closure params:
 * c) GridGlobal/MinSize [Default: 20, Minimum map size (m).]
 
 ## 2 - Localising with a built map
-* a) AMCL: `roslaunch bacchus_slam amcl_localization.launch`
-* b) RTAB-SLAM: `roslaunch bacchus_slam rtabmap_slam.launch localization:=true`
+### 2.1 - AMCL 
+### 2.1.1 - Using the same plant stage 
+In order to localise using the 2D occupancy map created previously in section 1.1 with Hector SLAM, we can use the AMCL probabilistic localization system. To do so, change the `nav_map_yaml` paremeter in `~/row_ws/src/bacchus_lcas/bacchus_slam/amcl_localization.launch` to the map name created in section 1.1.
 
-### 2.1 - Using the same plant stage
-> sdwfasdfasdf
-### 2.2 - Using a different plant stage
- 
-### REMOVE: List of experiments:
+Then launch the following, and test the localisation perfomance:
 
-- mapping with all the SLAM system and tuning them with the parameters specified in the previous section. 
+`roslaunch bacchus_slam amcl_localization.launch`
 
-- 2 worlds where the plants are the same but the terrain is different (1 flat, 1 bumpy): to show the difference between indoor-like environment vs going outdoors where the terrain is more difficult and we cannot rely on the wheel odometry.
 
-- mapping and then localisation with RTAB/hector between two different plant stages: to show the consequences of temporal changes in the structure of the environment. 
+### 2.1.2 - Using another plant stage 
+In this step we will use the same map as in the previous step, however we will change the plant stage simulating that some time has passed since the mapping activity, and the plants have grown.
 
-# REMOVE: Navigation:
-regarding navigation, we can make the robot move with teleoperation as the activity will be more engaging in that way. 
- 
-Since we have the move_base ready, we can also give the possibiliy to make the robot move autonomusly between a set of predefined poses.
+To do so, change the `world_name` parameter in `~/row_ws/src/bacchus_lcas/bacchus_slam/amcl_localization.launch` to `summer_school_stage3`. Check again the localisation performance running again the system with:
+
+`roslaunch bacchus_slam amcl_localization.launch`
+
+
+### 2.2 - RTAB-SLAM
+Following the same concept as in section 2.1, we are going to test now the RTAB-SLAM framework in localisation only mode. 
+### 2.2.1 - Using the same plant stage 
+In order to localise with the map created in section 1.3 with RTAB-SLAM, we need to change the `localization` parameter in `~/row_ws/src/bacchus_lcas/bacchus_slam/rtabmap_slam.launch` to `True`.
+And then run:
+
+`roslaunch bacchus_slam rtabmap_slam.launch`
+
+### 2.2.2 - Using another plant stage 
+In this step we will use the same map as in the previous step, however we will change the plant stage simulating that some time has passed since the mapping activity, and the plants have grown.
+
+To do so, change the `world_name` parameter in `~/row_ws/src/bacchus_lcas/bacchus_slam/rtabmap_slam.launch` to `summer_school_stage3`. Check again the localisation performance running again the system with:
+
+`roslaunch bacchus_slam rtabmap_slam.launch`
+
+# Navigation:
+In order to control the robot with the keyboard. Launch the following command after the simulation has started:
+
+`roslaunch bacchus_slam thorvald_teleop.launch`
+
+The instructions on how to give the command will appear on screen.
+
+NOTE: Remember that in order to provide the moving inputs, the terminal window/tab with the previous `roslaunch` command has to be the active window.
