@@ -17,7 +17,7 @@ _Labbé, M. and Michaud, F., 2019. RTAB‐Map as an open‐source lidar and visu
 ### 1.1 - Hector SLAM
 `roslaunch bacchus_slam hector_slam.launch`
 
-Hector SLAM parameters can be changed in `/bacchus_lcas/bacchus_slam/launc/hector_slam.launch` 
+Hector SLAM parameters can be changed in `~/ros_ws/src/bacchus_lcas/bacchus_slam/launc/hector_slam.launch` 
 
 **Parameters to tune:**
 * a) laser_min_dist    [Default: 0.4]: The minimum distance [m] for laser scan endpoints to be used by the system. Scan endpoints closer than this value are ignored.
