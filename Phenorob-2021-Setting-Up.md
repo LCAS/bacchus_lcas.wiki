@@ -26,7 +26,7 @@ https://github.com/LCAS/bacchus_lcas/tree/summer_school_2021
 ### 3 - Run the Docker image and access the virtual desktop
 To run the image execute the following command:
 
-`sudo docker run -p 6080:80 -e RESOLUTION=1920x1080  sergimolina/phenorob_summer_school:latest`
+`sudo docker run -p 6080:80 -e RESOLUTION=1920x1080  sergimolina/phenorob_summer_school_2021:latest`
 
 NOTE: to stop the running image container do `Control+C` in the terminal where the previous `docker run` comand was executed.
 
