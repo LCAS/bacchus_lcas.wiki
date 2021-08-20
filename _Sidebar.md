@@ -6,6 +6,6 @@
 
 
 ## Workshops
-#### Phenorob Summer School 2021
+#### [Phenorob Summer School 2021](Summer-School-2021-PhenoRob)
 * [Setting up](https://github.com/LCAS/bacchus_lcas/wiki/Phenorob-2021-Setting-Up)
 * [Activities](https://github.com/LCAS/bacchus_lcas/wiki/Phenorob-2021-Activities)
