@@ -15,7 +15,7 @@ This command downloads a test image and runs it in a container. When the contain
 
 ### 2 - Get our Docker image
 Everything that is required to run our system including all dependencies is contained in our Docker image. 
-In order to get it, run the following command: (9GB free required)
+In order to get it, run the following command: (8GB free required)
  
 `sudo docker pull sergimolina/phenorob_summer_school_2021:latest`
 
@@ -25,7 +25,8 @@ https://github.com/LCAS/bacchus_lcas/tree/summer_school_2021
 
 ### 3 - Run the Docker image and access the virtual desktop
 To run the image execute the following command:
-'sudo docker run -p 6080:80 -e RESOLUTION=1920x1080  sergimolina/phenorob_summer_school:latest'
+
+`sudo docker run -p 6080:80 -e RESOLUTION=1920x1080  sergimolina/phenorob_summer_school:latest`
 
 NOTE: to stop the running image container do `Control+C` in the terminal where the previous `docker run` comand was executed.
 
