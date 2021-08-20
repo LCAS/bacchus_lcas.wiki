@@ -17,7 +17,7 @@ This command downloads a test image and runs it in a container. When the contain
 Everything that is required to run our system including all dependencies is contained in our Docker image. 
 In order to get it, run the following command: (9GB free required)
  
-`sudo docker pull lcasuol/bacchus_gazebo`
+`sudo docker pull sergimolina/phenorob_summer_school_2021:latest`
 
 NOTE: If you are interested to get the source code in the future, please check:
 https://github.com/LCAS/bacchus_lcas/tree/summer_school_2021
@@ -25,10 +25,8 @@ https://github.com/LCAS/bacchus_lcas/tree/summer_school_2021
 
 ### 3 - Run the Docker image and access the virtual desktop
 To run the image execute the following command:
-`sudo docker run --name phenorob -p 6080:6080  lcasuol/bacchus_gazebo`
+'sudo docker run -p 6080:80 -e RESOLUTION=1920x1080  sergimolina/phenorob_summer_school:latest'
 
-NOTE: to stop the running image container run:  `sudo docker stop phenorob`
+NOTE: to stop the running image container do `Control+C` in the terminal where the previous `docker run` comand was executed.
 
-Then, to access the virtual desktop, go to a web browser, type `localhost:6080` and then click on `vnc_lite.html`:
-![](https://github.com/LCAS/bacchus_lcas/blob/summer_school_2021/etc/images/access_virtual_desktop.png)
-
+Then, to access the virtual desktop, go to a web browser and type `localhost:6080`.
