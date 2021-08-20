@@ -59,7 +59,7 @@ Parameters to tune are the loop closure params:
 
 ## 2 - Localising with a built map
 ### 2.1 - AMCL 
-### 2.1.1 - Using the same plant stage 
+#### 2.1.1 - Using the same plant stage 
 In order to localise using the 2D occupancy map created previously in section 1.1 with Hector SLAM, we can use the AMCL probabilistic localization system. To do so, change the `nav_map_yaml` paremeter in `~/row_ws/src/bacchus_lcas/bacchus_slam/amcl_localization.launch` to the map name created in section 1.1.
 
 Then launch the following, and test the localisation perfomance:
@@ -67,7 +67,7 @@ Then launch the following, and test the localisation perfomance:
 `roslaunch bacchus_slam amcl_localization.launch`
 
 
-### 2.1.2 - Using another plant stage 
+#### 2.1.2 - Using another plant stage 
 In this step we will use the same map as in the previous step, however we will change the plant stage simulating that some time has passed since the mapping activity, and the plants have grown.
 
 To do so, change the `world_name` parameter in `~/row_ws/src/bacchus_lcas/bacchus_slam/amcl_localization.launch` to `summer_school_stage3`. Check again the localisation performance running again the system with:
@@ -77,13 +77,13 @@ To do so, change the `world_name` parameter in `~/row_ws/src/bacchus_lcas/bacchu
 
 ### 2.2 - RTAB-SLAM
 Following the same concept as in section 2.1, we are going to test now the RTAB-SLAM framework in localisation only mode. 
-### 2.2.1 - Using the same plant stage 
+#### 2.2.1 - Using the same plant stage 
 In order to localise with the map created in section 1.3 with RTAB-SLAM, we need to change the `localization` parameter in `~/row_ws/src/bacchus_lcas/bacchus_slam/rtabmap_slam.launch` to `True`.
 And then run:
 
 `roslaunch bacchus_slam rtabmap_slam.launch`
 
-### 2.2.2 - Using another plant stage 
+#### 2.2.2 - Using another plant stage 
 In this step we will use the same map as in the previous step, however we will change the plant stage simulating that some time has passed since the mapping activity, and the plants have grown.
 
 To do so, change the `world_name` parameter in `~/row_ws/src/bacchus_lcas/bacchus_slam/rtabmap_slam.launch` to `summer_school_stage3`. Check again the localisation performance running again the system with:
