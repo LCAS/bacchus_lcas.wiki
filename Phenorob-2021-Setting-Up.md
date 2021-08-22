@@ -1,6 +1,6 @@
 # Setting up:
 ###  1 - Install docker
-The only requirement to launch our system is to have docker installed. To do so follow the next 2 steps:
+The only requirement to launch our system is to have docker installed. On Linux, to do so follow the next 2 steps, on other platforms, check https://docs.docker.com/get-docker/:
 
 `curl -fsSL https://get.docker.com -o get-docker.sh`
 
