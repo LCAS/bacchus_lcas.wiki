@@ -17,7 +17,7 @@ _Labbé, M. and Michaud, F., 2019. RTAB‐Map as an open‐source lidar and visu
 ### 1.1 - Hector SLAM
 `roslaunch bacchus_slam hector_slam.launch`
 
-Hector SLAM parameters can be changed in `~/ros_ws/src/bacchus_lcas/bacchus_slam/launc/hector_slam.launch` 
+Hector SLAM parameters can be changed in `~/ros_ws/src/bacchus_lcas/bacchus_slam/launch/hector_slam.launch` 
 
 **Parameters to tune:**
 * a) laser_min_dist    [Default: 0.4]: The minimum distance [m] for laser scan endpoints to be used by the system. Scan endpoints closer than this value are ignored.
@@ -37,9 +37,9 @@ NOTE: the map will be saved in the location where the command is run (unless the
 ### 1.2 - LIO-SAM
 `roslaunch bacchus_slam lio_slam.launch`
  
- LIO-SAM parameters could be found in <catkin_ws>/src/liosam/config/params.yaml 
+LIO-SAM parameters can be changed in `~/ros_ws/src/bacchus_lcas/bacchus_slam/config/lio_sam_params.yaml` 
 
-Parameters to tune are the loop closure params:
+Parameters that we can tune:
 * a) loopClosureEnableFlag [Default: true]
 * b) loopClosureFrequency [Default: 1.0, Hz]
 * c) surroundingKeyframeSize [Default: 50] 
@@ -52,7 +52,7 @@ Parameters to tune are the loop closure params:
 ### 1.3 - RTAB-SLAM
 `roslaunch bacchus_slam rtabmap_slam.launch`
 
- RTAB-MAP has around 460 params that could be tuned, the full list could be found [here](https://github.com/introlab/rtabmap/blob/master/corelib/include/rtabmap/core/Parameters.h). However, due to time brevity, we will be experimenting with the following parameters: 
+ RTAB-MAP has around 460 params that could be tuned, the full list could be found [here](https://github.com/introlab/rtabmap/blob/master/corelib/include/rtabmap/core/Parameters.h). However, due to time brevity, we can experiment with the following parameters: 
 * a) Reg/Strategy [Default: 1, Loop closure transformation: 0=Visual, 1=ICP, 2=Visual+ICP]
 * b) Reg/Force3DoF [Default: true, Force 3 degrees-of-freedom transform (3Dof: x,y and yaw). Parameters z, roll and pitch will be set to 0.]
 * c) GridGlobal/MinSize [Default: 20, Minimum map size (m).]
