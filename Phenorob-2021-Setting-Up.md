@@ -18,7 +18,7 @@ This command downloads a test image and runs it in a container. When the contain
 
 ## 2 - Get our Docker image
 Everything that is required to run our system including all dependencies is contained in our Docker image. 
-In order to get it, run the following command: (8GB free disk space required)
+In order to get it, run the following command: (~7GB free disk space required)
  
 `sudo docker pull sergimolina/phenorob_summer_school_2021:latest`
 
