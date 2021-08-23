@@ -19,9 +19,7 @@ _Shan, T., Englot, B., Meyers, D., Wang, W., Ratti, C. and Rus, D., 2020, Octobe
 ### 1.1 - Hector SLAM
 `roslaunch bacchus_slam hector_slam.launch`
 
-Hector SLAM parameters can be changed in `~/ros_ws/src/bacchus_lcas/bacchus_slam/launch/hector_slam.launch` 
-
-**Parameters to tune:**
+**Parameters to tune (`~/ros_ws/src/bacchus_lcas/bacchus_slam/launch/hector_slam.launch` ):**
 * a) laser_min_dist    [Default: 0.4]: The minimum distance [m] for laser scan endpoints to be used by the system. Scan endpoints closer than this value are ignored.
 * b) laser_max_dist    [Default: 30.0]: The maximum distance [m] for laser scan endpoints to be used by the system. Scan endpoints farther away than this value are ignored.
 * c) laser_z_min_value [Default: -1.0]: The minimum height [m] relative to the laser scanner frame for laser scan endpoints to be used by the system. Scan endpoints lower than this value are ignored.
@@ -37,30 +35,36 @@ NOTE: the map will be saved in the location where the command is run (unless the
 
 
 ### 1.2 - RTAB-SLAM
-`roslaunch bacchus_slam rtabmap_slam.launch`
-
- RTAB-MAP has around 460 params that could be tuned, the full list could be found [here](https://github.com/introlab/rtabmap/blob/master/corelib/include/rtabmap/core/Parameters.h). However, due to time brevity, we can experiment with the following parameters: 
-* a) Reg/Strategy [Default: 1, Loop closure transformation: 0=Visual, 1=ICP, 2=Visual+ICP]
-* b) Reg/Force3DoF [Default: true, Force 3 degrees-of-freedom transform (3Dof: x,y and yaw). Parameters z, roll and pitch will be set to 0.]
-* c) GridGlobal/MinSize [Default: 20, Minimum map size (m).]
+`roslaunch bacchus_slam rtabmap_rgbd_slam.launch`
 
 
 
+Between the RTAB-MAP and the visual odometry nodes, there are hundreds of parameters that could be tuned (find them by doing `rosrun rtabmap_ros rtabmap --params` and `rosrun rtabmap_ros rgbd_odometry --params`).
+**We can experiment with the following parameters found in `~/ros_ws/src/bacchus_lcas/bacchus_slam/launch/rtabmap_rgbd_slam.launch`:**
+
+* a) Odom/Strategy [Default: 5]: 0=Frame-to-Map (F2M) 1=Frame-to-Frame (F2F) 2=Fovis 3=viso2 4=DVO-SLAM 5=ORB_SLAM2 6=OKVIS 7=LOAM 8=MSCKF_VIO 9=VINS-Fusion
+* b) Kp/DetectorStrategy [Default: 9]: 2=ORB  7=BRISK 8=GFTT/ORB 9=KAZE 10=ORB-OCTREE 11=SuperPoint 15=PyDetector
+* c) Optimizer/Strategy [Default: 3]: Graph optimization strategy: 0=TORO, 1=g2o, 3=Ceres
+* d) RGBD/OptimizeMaxError [Default: 3]: Reject loop closures if optimization error ratio is greater than this value [meters] (0=disabled). Ratio is computed as absolute error over standard deviation of each link. This will help to detect when a wrong loop closure is added to the graph.
 
 ### 1.2 - LIO-SAM
 `roslaunch bacchus_slam lio_slam.launch`
  
-LIO-SAM parameters can be changed in `~/ros_ws/src/bacchus_lcas/bacchus_slam/config/lio_sam_params.yaml` 
+**Parameters that we can tune (`~/ros_ws/src/bacchus_lcas/bacchus_slam/config/lio_sam_params.yaml` ):**
 
-Parameters that we can tune:
-* a) loopClosureEnableFlag [Default: true]
-* b) loopClosureFrequency [Default: 1.0, Hz]
-* c) surroundingKeyframeSize [Default: 50] 
-* d) historyKeyframeSearchRadius [Default: 15.0, meters]
-* e) historyKeyframeSearchTimeDiff [Default: 30.0, seconds]
-* f) historyKeyframeSearchNum [Default: 25]
-* g) historyKeyframeFitnessScore [Default: 0.3]
+* a) edgeThreshold [Default: 1.0]:
+* b) surfThreshold [Default: 0.1]:
+* c) edgeFeatureMinValidNum [Default: 10] :
+* d) surfFeatureMinValidNum [Default: 100]:
 
+* e) surroundingkeyframeAddingDistThreshold [Default: 1.0]:meters, regulate keyframe adding threshold
+* f) surroundingkeyframeAddingAngleThreshold [Default: 0.2]:radians, regulate keyframe adding threshold
+* g) surroundingKeyframeDensity [Default: 2.0]:meters, downsample surrounding keyframe poses
+
+* h) historyKeyframeSearchRadius [Default: 15.0]:meters, key frame that is within n meters from current pose will be considerd for loop closure
+* i) historyKeyframeSearchTimeDiff [Default: 30.0]:seconds, key frame that is n seconds older will be considered for loop closure
+* j) historyKeyframeSearchNum [Default: 25]:number of hostory key frames will be fused into a submap for loop closure
+* k) historyKeyframeFitnessScore [Default: 0.3]:icp threshold, the smaller the better alignment
 
 ## 2 - Localising with a built map
 ### 2.1 - AMCL 
