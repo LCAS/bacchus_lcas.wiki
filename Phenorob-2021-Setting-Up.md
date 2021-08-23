@@ -35,3 +35,5 @@ NOTE: to stop the running image container do `Control+C` in the terminal where t
 
 Then, to access the virtual desktop, go to a web browser and type `localhost:6080`.
 
+![](https://github.com/LCAS/bacchus_lcas/blob/summer_school_2021/etc/images/virtual_desktop.png)
+
