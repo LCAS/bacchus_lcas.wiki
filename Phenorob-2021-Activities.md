@@ -17,6 +17,8 @@ _Shan, T., Englot, B., Meyers, D., Wang, W., Ratti, C. and Rus, D., 2020, Octobe
 ## 1 - Mapping with all 3 SLAM frameworks
 
 ### 1.1 - Hector SLAM
+![](https://github.com/LCAS/bacchus_lcas/blob/summer_school_2021/etc/images/hector_mapping.png)
+
 `roslaunch bacchus_slam hector_slam.launch`
 
 **Parameters to tune (`~/ros_ws/src/bacchus_lcas/bacchus_slam/launch/hector_slam.launch` ):**
@@ -35,6 +37,7 @@ NOTE: the map will be saved in the location where the command is run (unless the
 
 
 ### 1.2 - RTAB-SLAM
+![](https://github.com/LCAS/bacchus_lcas/blob/summer_school_2021/etc/images/rtabmap_slam.png)
 `roslaunch bacchus_slam rtabmap_rgbd_slam.launch`
 
 **Parameters to tune (`~/ros_ws/src/bacchus_lcas/bacchus_slam/launch/rtabmap_rgbd_slam.launch`):**
@@ -48,6 +51,7 @@ NOTE: the map will be saved in the location where the command is run (unless the
 NOTE: Between the RTAB-MAP and the visual odometry nodes, there are hundreds of parameters that could be tuned (find them by doing `rosrun rtabmap_ros rtabmap --params` and `rosrun rtabmap_ros rgbd_odometry --params`). Feel free to added them in the launch file and tune them.
 
 ### 1.2 - LIO-SAM
+![](https://github.com/LCAS/bacchus_lcas/blob/summer_school_2021/etc/images/lio_sam.png)
 `roslaunch bacchus_slam lio_slam.launch`
  
 **Parameters that we can tune (`~/ros_ws/src/bacchus_lcas/bacchus_slam/config/lio_sam_params.yaml` ):**
@@ -69,6 +73,7 @@ NOTE: Between the RTAB-MAP and the visual odometry nodes, there are hundreds of 
 ## 2 - Localising with a built map
 ### 2.1 - AMCL 
 #### 2.1.1 - Using the same plant stage 
+![](https://github.com/LCAS/bacchus_lcas/blob/summer_school_2021/etc/images/amcl_localisation_stage0.png)
 In order to localise using the 2D occupancy map created previously in section 1.1 with Hector SLAM, we can use the AMCL probabilistic localization system. To do so, change the `nav_map_yaml` paremeter in `~/row_ws/src/bacchus_lcas/bacchus_slam/amcl_localization.launch` to the map name created in section 1.1.
 
 Then launch the following, and test the localisation perfomance:
