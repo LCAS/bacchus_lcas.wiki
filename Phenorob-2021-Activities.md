@@ -87,17 +87,17 @@ To do so, change the `world_name` parameter in `~/row_ws/src/bacchus_lcas/bacchu
 ### 2.2 - RTAB-SLAM
 Following the same concept as in section 2.1, we are going to test now the RTAB-SLAM framework in localisation only mode. 
 #### 2.2.1 - Using the same plant stage 
-In order to localise with the map created in section 1.3 with RTAB-SLAM, we need to change the `localization` parameter in `~/row_ws/src/bacchus_lcas/bacchus_slam/rtabmap_slam.launch` to `True`.
+In order to localise with the map created in section 1.3 with RTAB-SLAM, we need to change the `localization` parameter in `~/row_ws/src/bacchus_lcas/bacchus_slam/rtabmap_rgbd_slam.launch` to `True`.
 And then run:
 
-`roslaunch bacchus_slam rtabmap_slam.launch`
+`roslaunch bacchus_slam rtabmap_rgbd_slam.launch`
 
 #### 2.2.2 - Using another plant stage 
 In this step we will use the same map as in the previous step, however we will change the plant stage simulating that some time has passed since the mapping activity, and the plants have grown.
 
-To do so, change the `world_name` parameter in `~/row_ws/src/bacchus_lcas/bacchus_slam/rtabmap_slam.launch` to `summer_school_stage3`. Check again the localisation performance running again the system with:
+To do so, change the `world_name` parameter in `~/row_ws/src/bacchus_lcas/bacchus_slam/rtabmap_rgbd_slam.launch` to `summer_school_stage3`. Check again the localisation performance running again the system with:
 
-`roslaunch bacchus_slam rtabmap_slam.launch`
+`roslaunch bacchus_slam rtabmap_rgbd_slam.launch`
 
 # Navigation:
 In order to control the robot with the keyboard. Launch the following command after the simulation has started:
