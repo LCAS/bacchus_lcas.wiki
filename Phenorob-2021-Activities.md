@@ -4,14 +4,15 @@
 _Kohlbrecher, S., Von Stryk, O., Meyer, J. and Klingauf, U., 2011, November. A flexible and scalable SLAM system with full 3D motion estimation. In 2011 IEEE international symposium on safety, security, and rescue robotics (pp. 155-160). IEEE._
 
 
+- LIO-SAM [3D lidar]: (https://github.com/TixiaoShan/LIO-SAM)
+
+_Shan, T., Englot, B., Meyers, D., Wang, W., Ratti, C. and Rus, D., 2020, October. Lio-sam: Tightly-coupled lidar inertial odometry via smoothing and mapping. In 2020 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) (pp. 5135-5142). IEEE._
+
+
 - RTAB-SLAM [RGB-D]: (http://wiki.ros.org/rtabmap_ros)
 
 _Labbé, M. and Michaud, F., 2019. RTAB‐Map as an open‐source lidar and visual simultaneous localization and mapping library for large‐scale and long‐term online operation. Journal of Field Robotics, 36(2), pp.416-446._
 
-
-- LIO-SAM [3D lidar]: (https://github.com/TixiaoShan/LIO-SAM)
-
-_Shan, T., Englot, B., Meyers, D., Wang, W., Ratti, C. and Rus, D., 2020, October. Lio-sam: Tightly-coupled lidar inertial odometry via smoothing and mapping. In 2020 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) (pp. 5135-5142). IEEE._
 
 # Activities:
 ## 1 - Mapping with all 3 SLAM frameworks
@@ -35,21 +36,6 @@ In order to save the 2d occupancy map created, we can call the following command
 
 NOTE: the map will be saved in the location where the command is run (unless the path is specified in the <map_file_name>)
 
-
-### 1.2 - RTAB-SLAM
-![](https://github.com/LCAS/bacchus_lcas/blob/summer_school_2021/etc/images/rtabmap_slam.png)
-`roslaunch bacchus_slam rtabmap_rgbd_slam.launch`
-
-**Parameters to tune (`~/ros_ws/src/bacchus_lcas/bacchus_slam/launch/rtabmap_rgbd_slam.launch`):**
-
-* a) Odom/Strategy [Default: 0]: 0=Frame-to-Map (F2M) 1=Frame-to-Frame (F2F) 2=Fovis 3=viso2 4=DVO-SLAM 5=ORB_SLAM2 6=OKVIS 7=LOAM 8=MSCKF_VIO 9=VINS-Fusion
-* b) Kp/DetectorStrategy [Default: 9]: 2=ORB  7=BRISK 8=GFTT/ORB 9=KAZE 10=ORB-OCTREE 11=SuperPoint 15=PyDetector
-* c) Optimizer/Strategy [Default: 3]: Graph optimization strategy: 0=TORO, 1=g2o, 3=Ceres
-* d) RGBD/OptimizeMaxError [Default: 3]: Reject loop closures if optimization error ratio is greater than this value [meters] (0=disabled). Ratio is computed as absolute error over standard deviation of each link. This will help to detect when a wrong loop closure is added to the graph.
-
-
-NOTE: Between the RTAB-MAP and the visual odometry nodes, there are hundreds of parameters that could be tuned (find them by doing `rosrun rtabmap_ros rtabmap --params` and `rosrun rtabmap_ros rgbd_odometry --params`). Feel free to added them in the launch file and tune them.
-
 ### 1.2 - LIO-SAM
 ![](https://github.com/LCAS/bacchus_lcas/blob/summer_school_2021/etc/images/lio_sam.png)
 `roslaunch bacchus_slam lio_slam.launch`
@@ -69,6 +55,23 @@ NOTE: Between the RTAB-MAP and the visual odometry nodes, there are hundreds of 
 * i) historyKeyframeSearchTimeDiff [Default: 30.0]:seconds, key frame that is n seconds older will be considered for loop closure
 * j) historyKeyframeSearchNum [Default: 25]:number of hostory key frames will be fused into a submap for loop closure
 * k) historyKeyframeFitnessScore [Default: 0.3]:icp threshold, the smaller the better alignment
+
+
+
+### 1.2 - RTAB-SLAM
+![](https://github.com/LCAS/bacchus_lcas/blob/summer_school_2021/etc/images/rtabmap_slam.png)
+`roslaunch bacchus_slam rtabmap_rgbd_slam.launch`
+
+**Parameters to tune (`~/ros_ws/src/bacchus_lcas/bacchus_slam/launch/rtabmap_rgbd_slam.launch`):**
+
+* a) Odom/Strategy [Default: 0]: 0=Frame-to-Map (F2M) 1=Frame-to-Frame (F2F) 2=Fovis 3=viso2 4=DVO-SLAM 5=ORB_SLAM2 6=OKVIS 7=LOAM 8=MSCKF_VIO 9=VINS-Fusion
+* b) Kp/DetectorStrategy [Default: 9]: 2=ORB  7=BRISK 8=GFTT/ORB 9=KAZE 10=ORB-OCTREE 11=SuperPoint 15=PyDetector
+* c) Optimizer/Strategy [Default: 3]: Graph optimization strategy: 0=TORO, 1=g2o, 3=Ceres
+* d) RGBD/OptimizeMaxError [Default: 3]: Reject loop closures if optimization error ratio is greater than this value [meters] (0=disabled). Ratio is computed as absolute error over standard deviation of each link. This will help to detect when a wrong loop closure is added to the graph.
+
+
+NOTE: Between the RTAB-MAP and the visual odometry nodes, there are hundreds of parameters that could be tuned (find them by doing `rosrun rtabmap_ros rtabmap --params` and `rosrun rtabmap_ros rgbd_odometry --params`). Feel free to added them in the launch file and tune them.
+
 
 ## 2 - Localising with a built map
 ### 2.1 - AMCL 
