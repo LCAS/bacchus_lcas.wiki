@@ -39,7 +39,7 @@ NOTE: the map will be saved in the location where the command is run (unless the
 
 **Parameters to tune (`~/ros_ws/src/bacchus_lcas/bacchus_slam/launch/rtabmap_rgbd_slam.launch`):**
 
-* a) Odom/Strategy [Default: 5]: 0=Frame-to-Map (F2M) 1=Frame-to-Frame (F2F) 2=Fovis 3=viso2 4=DVO-SLAM 5=ORB_SLAM2 6=OKVIS 7=LOAM 8=MSCKF_VIO 9=VINS-Fusion
+* a) Odom/Strategy [Default: 0]: 0=Frame-to-Map (F2M) 1=Frame-to-Frame (F2F) 2=Fovis 3=viso2 4=DVO-SLAM 5=ORB_SLAM2 6=OKVIS 7=LOAM 8=MSCKF_VIO 9=VINS-Fusion
 * b) Kp/DetectorStrategy [Default: 9]: 2=ORB  7=BRISK 8=GFTT/ORB 9=KAZE 10=ORB-OCTREE 11=SuperPoint 15=PyDetector
 * c) Optimizer/Strategy [Default: 3]: Graph optimization strategy: 0=TORO, 1=g2o, 3=Ceres
 * d) RGBD/OptimizeMaxError [Default: 3]: Reject loop closures if optimization error ratio is greater than this value [meters] (0=disabled). Ratio is computed as absolute error over standard deviation of each link. This will help to detect when a wrong loop closure is added to the graph.
