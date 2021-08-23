@@ -82,6 +82,7 @@ Then launch the following, and test the localisation perfomance:
 
 
 #### 2.1.2 - Using another plant stage 
+![](https://github.com/LCAS/bacchus_lcas/blob/summer_school_2021/etc/images/amcl_localisation_stage3.png)
 In this step we will use the same map as in the previous step, however we will change the plant stage simulating that some time has passed since the mapping activity, and the plants have grown.
 
 To do so, change the `world_name` parameter in `~/row_ws/src/bacchus_lcas/bacchus_slam/amcl_localization.launch` to `summer_school_stage3`. Check again the localisation performance running again the system with:
