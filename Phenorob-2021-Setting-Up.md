@@ -33,7 +33,7 @@ To run the image execute the following command:
 
 NOTE: to stop the running image container do `Control+C` in the terminal where the previous `docker run` comand was executed.
 
-Then, to access the virtual desktop, go to a web browser and type `localhost:6080`.
+Then, to access the virtual desktop, go to a web browser and type `localhost:6080`, you should see something like the image below.
 
 ![](https://github.com/LCAS/bacchus_lcas/blob/summer_school_2021/etc/images/virtual_desktop.png)
 
