@@ -92,6 +92,13 @@ To do so, change the `world_name` parameter in `~/row_ws/src/bacchus_lcas/bacchu
 
 `roslaunch bacchus_slam amcl_localization.launch`
 
+#### 2.1.3 - Spawning the robot into different location in the map (optional)
+This activity is mainly to test if the localization algorithm can recover the robot location if it has been spawn into new location, in robotics community this is known as 'Kidnapped robot problem'. 
+
+For example to spawn the robot at (10,10), run the following command:
+
+`roslaunch bacchus_slam amcl_localization.launch X_INIT:=10 Y_INIT:=10`
+
 
 ### 2.2 - RTAB-SLAM
 Following the same concept as in section 2.1, we are going to test now the RTAB-SLAM framework in localisation only mode. 
@@ -113,8 +120,6 @@ To do so, change the `world_name` parameter in `~/row_ws/src/bacchus_lcas/bacchu
 `roslaunch bacchus_slam rtabmap_rgbd_slam.launch`
 
 #### 2.2.3 - Spawning the robot into different location in the map (optional)
-This activity is mainly to test if the localization algorithm can recover the robot location if it has been spawn into new location, in robotics community this is known as 'Kidnapped robot problem'. 
-
 For example to spawn the robot at (10,10), run the following command:
 
 `roslaunch bacchus_slam rtabmap_rgbd_slam.launch localization:=true X_INIT:=10 Y_INIT:=10`
