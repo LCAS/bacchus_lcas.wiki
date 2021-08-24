@@ -7,7 +7,7 @@ The only requirement to launch our system is to have docker installed. On Linux,
 
 `curl -fsSL https://get.docker.com -o get-docker.sh`
 
-`sudo sh test-docker.sh`
+`sudo sh get-docker.sh`
 
 
 To verify that Docker is installed correctly, run the `hello-world` image with:
