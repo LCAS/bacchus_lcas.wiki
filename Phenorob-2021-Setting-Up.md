@@ -16,7 +16,7 @@ To verify that Docker is installed correctly, run the `hello-world` image with:
 
 This command downloads a test image and runs it in a container. When the container runs, it prints an informational message and exits. The output of the last command would look something like this: 
 
-![docker-hello-world](https://user-images.githubusercontent.com/16346552/130628655-7c33b278-243f-49e5-a465-a0d0a8a8f629.png)
+![docker-hello-world](https://user-images.githubusercontent.com/16346552/130629362-e016b7d3-31ef-45f6-8841-5e446ad54ab8.png)
 
 ## 2 - Get our Docker image
 Everything that is required to run our system including all dependencies is contained in our Docker image. 
