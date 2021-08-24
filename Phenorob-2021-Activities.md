@@ -101,12 +101,24 @@ And then run:
 
 `roslaunch bacchus_slam rtabmap_rgbd_slam.launch`
 
+Or we can pass the `localization` argument through the command line as follows:
+
+`roslaunch bacchus_slam rtabmap_rgbd_slam.launch localization:=True`
+
 #### 2.2.2 - Using another plant stage 
 In this step we will use the same map as in the previous step, however we will change the plant stage simulating that some time has passed since the mapping activity, and the plants have grown.
 
 To do so, change the `world_name` parameter in `~/row_ws/src/bacchus_lcas/bacchus_slam/rtabmap_rgbd_slam.launch` to `summer_school_stage3`. Check again the localisation performance running again the system with:
 
 `roslaunch bacchus_slam rtabmap_rgbd_slam.launch`
+
+#### 2.2.3 - Spawning the robot into different location in the map (optional)
+This activity is mainly to test if the localization algorithm can recover the robot location if it has been spawn into new location, in robotics community this is known as 'Kidnapped robot problem'. 
+
+For example to spawn the robot at (10,10), run the following command:
+
+`roslaunch bacchus_slam rtabmap_rgbd_slam.launch localization:=true X_INIT:=10 Y_INIT:=10`
+
 
 # Navigation:
 In order to control the robot with the keyboard. Launch the following command after the simulation has started:
