@@ -15,18 +15,12 @@ _Labbé, M. and Michaud, F., 2019. RTAB‐Map as an open‐source lidar and visu
 
 
 # Activities:
-## 1 - Mapping with all 3 SLAM frameworks
+## 1 - HECTOR SLAM
 
-### 1.1 - Hector SLAM
+### 1.1 - Hector SLAM 
 ![](https://github.com/LCAS/bacchus_lcas/blob/summer_school_2021/etc/images/hector_mapping.png)
 
 `roslaunch bacchus_slam hector_slam.launch`
-
-**Parameters to tune (`~/ros_ws/src/bacchus_lcas/bacchus_slam/launch/hector_slam.launch` ):**
-* a) laser_min_dist    [Default: 0.4]: The minimum distance [m] for laser scan endpoints to be used by the system. Scan endpoints closer than this value are ignored.
-* b) laser_max_dist    [Default: 30.0]: The maximum distance [m] for laser scan endpoints to be used by the system. Scan endpoints farther away than this value are ignored.
-* c) laser_z_min_value [Default: -1.0]: The minimum height [m] relative to the laser scanner frame for laser scan endpoints to be used by the system. Scan endpoints lower than this value are ignored.
-* d) laser_z_max_value [Default: 1.0]: The maximum height [m] relative to the laser scanner frame for laser scan endpoints to be used by the system. Scan endpoints higher than this value are ignored.
 
 **Saving the map**
 
@@ -36,7 +30,11 @@ In order to save the 2d occupancy map created, we can call the following command
 
 NOTE: the map will be saved in the location where the command is run (unless the path is specified in the <map_file_name>)
 
-### 1.2 - LIO-SAM
+### 1.2 - AMCL Localisation with Hector SLAM MAP
+
+
+
+## 2 - LIO-SAM
 ![](https://github.com/LCAS/bacchus_lcas/blob/summer_school_2021/etc/images/lio_sam.png)
 `roslaunch bacchus_slam lio_slam.launch`
  
@@ -58,7 +56,9 @@ NOTE: the map will be saved in the location where the command is run (unless the
 
 
 
-### 1.3 - RTAB-SLAM
+## 3 - RTAB-MAP
+
+### 3.1 - RTAB-MAP SLAM
 ![](https://github.com/LCAS/bacchus_lcas/blob/summer_school_2021/etc/images/rtabmap_slam.png)
 `roslaunch bacchus_slam rtabmap_rgbd_slam.launch`
 
@@ -72,6 +72,7 @@ NOTE: the map will be saved in the location where the command is run (unless the
 
 NOTE: Between the RTAB-MAP and the visual odometry nodes, there are hundreds of parameters that could be tuned (find them by doing `rosrun rtabmap_ros rtabmap --params` and `rosrun rtabmap_ros rgbd_odometry --params`). Feel free to added them in the launch file and tune them.
 
+### 3.2 - RTAB-MAP Localisation-only mode
 
 ## 2 - Localising with a built map
 ### 2.1 - AMCL 
