@@ -31,7 +31,22 @@ In order to save the 2d occupancy map created, we can call the following command
 NOTE: the map will be saved in the location where the command is run (unless the path is specified in the <map_file_name>)
 
 ### 1.2 - AMCL Localisation with Hector SLAM MAP
+#### 1.2.1 - Using the same plant stage 
+![](https://github.com/LCAS/bacchus_lcas/blob/summer_school_2021/etc/images/amcl_localisation_stage0.png)
+In order to localise using the 2D occupancy map created previously in section 1.1 with Hector SLAM, we can use the AMCL probabilistic localization system. To do so, change the `nav_map_yaml` paremeter in `~/row_ws/src/bacchus_lcas/bacchus_slam/amcl_localization.launch` to the map name created in section 1.1.
 
+Then launch the following, and test the localisation perfomance:
+
+`roslaunch bacchus_slam amcl_localization.launch`
+
+
+#### 1.2.2 - Using another plant stage 
+![](https://github.com/LCAS/bacchus_lcas/blob/summer_school_2021/etc/images/amcl_localisation_stage3.png)
+In this step we will use the same map as in the previous step, however we will change the plant stage simulating that some time has passed since the mapping activity, and the plants have grown.
+
+To do so, change the `world_name` parameter in `~/row_ws/src/bacchus_lcas/bacchus_slam/amcl_localization.launch` to `summer_school_stage3`. Check again the localisation performance running again the system with:
+
+`roslaunch bacchus_slam amcl_localization.launch`
 
 
 ## 2 - LIO-SAM
@@ -65,63 +80,16 @@ NOTE: the map will be saved in the location where the command is run (unless the
 * d) RGBD/OptimizeMaxError [Default: 3]: Reject loop closures if optimization error ratio is greater than this value [meters] (0=disabled). Ratio is computed as absolute error over standard deviation of each link. This will help to detect when a wrong loop closure is added to the graph.
 
 
-NOTE: Between the RTAB-MAP and the visual odometry nodes, there are hundreds of parameters that could be tuned (find them by doing `rosrun rtabmap_ros rtabmap --params` and `rosrun rtabmap_ros rgbd_odometry --params`). Feel free to added them in the launch file and tune them.
-
 ### 3.2 - RTAB-MAP Localisation-only mode
-
-## 2 - Localising with a built map
-### 2.1 - AMCL 
-#### 2.1.1 - Using the same plant stage 
-![](https://github.com/LCAS/bacchus_lcas/blob/summer_school_2021/etc/images/amcl_localisation_stage0.png)
-In order to localise using the 2D occupancy map created previously in section 1.1 with Hector SLAM, we can use the AMCL probabilistic localization system. To do so, change the `nav_map_yaml` paremeter in `~/row_ws/src/bacchus_lcas/bacchus_slam/amcl_localization.launch` to the map name created in section 1.1.
-
-Then launch the following, and test the localisation perfomance:
-
-`roslaunch bacchus_slam amcl_localization.launch`
-
-
-#### 2.1.2 - Using another plant stage 
-![](https://github.com/LCAS/bacchus_lcas/blob/summer_school_2021/etc/images/amcl_localisation_stage3.png)
-In this step we will use the same map as in the previous step, however we will change the plant stage simulating that some time has passed since the mapping activity, and the plants have grown.
-
-To do so, change the `world_name` parameter in `~/row_ws/src/bacchus_lcas/bacchus_slam/amcl_localization.launch` to `summer_school_stage3`. Check again the localisation performance running again the system with:
-
-`roslaunch bacchus_slam amcl_localization.launch`
-
-#### 2.1.3 - Spawning the robot into different location in the map (optional)
-This activity is mainly to test if the localization algorithm can recover the robot location if it has been spawn into new location, in robotics community this is known as 'Kidnapped robot problem'. 
-
-For example to spawn the robot at (10,10), run the following command:
-
-`roslaunch bacchus_slam amcl_localization.launch X_INIT:=10 Y_INIT:=10`
-
-
-### 2.2 - RTAB-SLAM
-Following the same concept as in section 2.1, we are going to test now the RTAB-SLAM framework in localisation only mode. 
-#### 2.2.1 - Using the same plant stage 
-In order to localise with the map created in section 1.3 with RTAB-SLAM, we need to change the `localization` parameter in `~/row_ws/src/bacchus_lcas/bacchus_slam/rtabmap_rgbd_slam.launch` to `True`.
-And then run:
-
-`roslaunch bacchus_slam rtabmap_rgbd_slam.launch`
-
-Or we can pass the `localization` argument through the command line as follows:
+In order to localise with the map created in the previous section we need to set the `localization` parameter to `True` by running the following:
 
 `roslaunch bacchus_slam rtabmap_rgbd_slam.launch localization:=True`
 
-#### 2.2.2 - Using another plant stage 
-In this step we will use the same map as in the previous step, however we will change the plant stage simulating that some time has passed since the mapping activity, and the plants have grown.
+In order to test if the localisation can recover the robot location if the robot is lost or moved to a another location while off (in the the robotics community this is know as the 'Kidnapped robot problem'), we can spawn the robot in another location. To do so we can run:
 
-To do so, change the `world_name` parameter in `~/row_ws/src/bacchus_lcas/bacchus_slam/rtabmap_rgbd_slam.launch` to `summer_school_stage3`. Check again the localisation performance running again the system with:
+`roslaunch bacchus_slam amcl_localization.launch localization:=True X_INIT:=10 Y_INIT:=10`
 
-`roslaunch bacchus_slam rtabmap_rgbd_slam.launch`
-
-#### 2.2.3 - Spawning the robot into different location in the map (optional)
-For example to spawn the robot at (10,10), run the following command:
-
-`roslaunch bacchus_slam rtabmap_rgbd_slam.launch localization:=true X_INIT:=10 Y_INIT:=10`
-
-
-# Navigation:
+# Navigation
 In order to control the robot with the keyboard. Launch the following command after the simulation has started:
 
 `roslaunch bacchus_slam thorvald_teleop.launch`
