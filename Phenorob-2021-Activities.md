@@ -40,19 +40,14 @@ NOTE: the map will be saved in the location where the command is run (unless the
  
 **Parameters that we can tune (`~/ros_ws/src/bacchus_lcas/bacchus_slam/config/lio_sam_params.yaml` ):**
 
-* a) edgeThreshold [Default: 1.0]:
-* b) surfThreshold [Default: 0.1]:
-* c) edgeFeatureMinValidNum [Default: 10] :
-* d) surfFeatureMinValidNum [Default: 100]:
+* a) surroundingkeyframeAddingDistThreshold [Default: 1.0]:meters, regulate keyframe adding threshold
+* b) surroundingkeyframeAddingAngleThreshold [Default: 0.2]:radians, regulate keyframe adding threshold
+* c) surroundingKeyframeDensity [Default: 2.0]:meters, downsample surrounding keyframe poses
 
-* e) surroundingkeyframeAddingDistThreshold [Default: 1.0]:meters, regulate keyframe adding threshold
-* f) surroundingkeyframeAddingAngleThreshold [Default: 0.2]:radians, regulate keyframe adding threshold
-* g) surroundingKeyframeDensity [Default: 2.0]:meters, downsample surrounding keyframe poses
-
-* h) historyKeyframeSearchRadius [Default: 15.0]:meters, key frame that is within n meters from current pose will be considerd for loop closure
-* i) historyKeyframeSearchTimeDiff [Default: 30.0]:seconds, key frame that is n seconds older will be considered for loop closure
-* j) historyKeyframeSearchNum [Default: 25]:number of hostory key frames will be fused into a submap for loop closure
-* k) historyKeyframeFitnessScore [Default: 0.3]:icp threshold, the smaller the better alignment
+* d) historyKeyframeSearchRadius [Default: 15.0]:meters, key frame that is within n meters from current pose will be considerd for loop closure
+* e) historyKeyframeSearchTimeDiff [Default: 30.0]:seconds, key frame that is n seconds older will be considered for loop closure
+* f) historyKeyframeSearchNum [Default: 25]:number of hostory key frames will be fused into a submap for loop closure
+* g) historyKeyframeFitnessScore [Default: 0.3]:icp threshold, the smaller the better alignment
 
 
 
