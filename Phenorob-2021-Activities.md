@@ -58,7 +58,7 @@ NOTE: the map will be saved in the location where the command is run (unless the
 
 
 
-### 1.2 - RTAB-SLAM
+### 1.3 - RTAB-SLAM
 ![](https://github.com/LCAS/bacchus_lcas/blob/summer_school_2021/etc/images/rtabmap_slam.png)
 `roslaunch bacchus_slam rtabmap_rgbd_slam.launch`
 
