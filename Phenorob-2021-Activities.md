@@ -80,12 +80,22 @@ To do so, change the `world_name` parameter in `~/row_ws/src/bacchus_lcas/bacchu
 
 NOTE: If your PC is low spec, please the recommended Odom/Strategy is 1=Frame-to-Frame (F2F).
 
+
+**Saving the map**
+
+The map is automatically saved when we stop RTAB-Map. But if we run again RTAB-Map in mapping mode, the old map will be deleted and only the last one will be kept. If we don't want the map to be deleted we can run the system in localization-only mode by doing the step 3.2 explained below.
+
 ### 3.2 - RTAB-MAP Localisation-only mode
-In order to localise with the map created in the previous section we need to set the `localization` parameter to `True` by running the following:
+In order run RTAB-MAp in localisation-only mode we need to set the `localization` parameter to `True` by running the following:
 
 `roslaunch bacchus_slam rtabmap_rgbd_slam.launch localization:=True`
 
-In order to test if the localisation can recover the robot location if the robot is lost or moved to a another location while off (in the the robotics community this is know as the 'Kidnapped robot problem'), we can spawn the robot in another location. To do so we can run:
+Then, to load the saved map, we will click the button with the two arrows in a circle ![](https://github.com/LCAS/bacchus_lcas/blob/summer_school_2021/etc/images/arrows.png) and then press OK in the pop-up window ![](https://github.com/LCAS/bacchus_lcas/blob/summer_school_2021/etc/images/popup.png).
+
+
+
+
+In order to test if the localisation can recover the robot location in case the robot is lost or moved to a another location while off (in the robotics community this is know as the 'Kidnapped robot problem'), we can spawn the robot in another location. To do so we can run:
 
 `roslaunch bacchus_slam rtabmap_rgbd_slam.launch localization:=True X_INIT:=-7 Y_INIT:=7`
 
