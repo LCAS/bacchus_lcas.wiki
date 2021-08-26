@@ -1,4 +1,4 @@
-# List of SLAM frameworks used:
+# List of SLAM systems used:
 - Hector SLAM [2D lidar]: (http://wiki.ros.org/hector_mapping)  
 
 _Kohlbrecher, S., Von Stryk, O., Meyer, J. and Klingauf, U., 2011, November. A flexible and scalable SLAM system with full 3D motion estimation. In 2011 IEEE international symposium on safety, security, and rescue robotics (pp. 155-160). IEEE._
