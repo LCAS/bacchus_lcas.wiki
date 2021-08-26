@@ -75,10 +75,10 @@ To do so, change the `world_name` parameter in `~/row_ws/src/bacchus_lcas/bacchu
 **Parameters to tune (`~/ros_ws/src/bacchus_lcas/bacchus_slam/launch/rtabmap_rgbd_slam.launch`):**
 
 * a) Odom/Strategy [Default: 0]: 0=Frame-to-Map (F2M) 1=Frame-to-Frame (F2F) 2=Fovis 3=viso2 4=DVO-SLAM 5=ORB_SLAM2 6=OKVIS 7=LOAM 8=MSCKF_VIO 9=VINS-Fusion
-* b) Kp/DetectorStrategy [Default: 9]: 2=ORB  7=BRISK 8=GFTT/ORB 9=KAZE 10=ORB-OCTREE 11=SuperPoint 15=PyDetector
-* c) Optimizer/Strategy [Default: 3]: Graph optimization strategy: 0=TORO, 1=g2o, 3=Ceres
+* b) Kp/DetectorStrategy [Default: 8]: 2=ORB  7=BRISK 8=GFTT/ORB 9=KAZE 10=ORB-OCTREE 11=SuperPoint 15=PyDetector
+* c) Optimizer/Strategy [Default: 1]: Graph optimization strategy: 0=TORO, 1=g2o, 3=Ceres
 
-NOTE: The map information will be automatically stored in `$HOME/.ros/rtabmap.db`.
+NOTE: If your PC is low spec, please the recommended Odom/Strategy is 1=Frame-to-Frame (F2F).
 
 ### 3.2 - RTAB-MAP Localisation-only mode
 In order to localise with the map created in the previous section we need to set the `localization` parameter to `True` by running the following:
