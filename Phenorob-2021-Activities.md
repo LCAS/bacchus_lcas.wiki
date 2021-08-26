@@ -17,6 +17,8 @@ _Labbé, M. and Michaud, F., 2019. RTAB‐Map as an open‐source lidar and visu
 # Activities:
 ## 1 - HECTOR SLAM
 
+You can also find a video guide of this first activity in : https://youtu.be/y3YAq190BDI
+
 ### 1.1 - Hector SLAM 
 ![](https://github.com/LCAS/bacchus_lcas/blob/summer_school_2021/etc/images/hector_mapping.png)
 
