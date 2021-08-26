@@ -87,7 +87,7 @@ In order to localise with the map created in the previous section we need to set
 
 In order to test if the localisation can recover the robot location if the robot is lost or moved to a another location while off (in the the robotics community this is know as the 'Kidnapped robot problem'), we can spawn the robot in another location. To do so we can run:
 
-`roslaunch bacchus_slam amcl_localization.launch localization:=True X_INIT:=-7 Y_INIT:=7`
+`roslaunch bacchus_slam rtabmap_rgbd_slam.launch localization:=True X_INIT:=-7 Y_INIT:=7`
 
 # Navigation
 In order to control the robot with the keyboard. Launch the following command after the simulation has started:
