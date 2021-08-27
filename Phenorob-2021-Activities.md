@@ -92,7 +92,7 @@ In order run RTAB-MAp in localisation-only mode we need to set the `localization
 
 `roslaunch bacchus_slam rtabmap_rgbd_slam.launch localization:=True`
 
-Then, to load the saved map, we will click the button with the two arrows in a circle ![](https://github.com/LCAS/bacchus_lcas/blob/summer_school_2021/etc/images/arrows.png) and then press OK in the pop-up window 
+Then, to load the saved map, we will click the button with the two arrows ![](https://github.com/LCAS/bacchus_lcas/blob/summer_school_2021/etc/images/arrows.png) and then press OK in the pop-up window 
 
 ![](https://github.com/LCAS/bacchus_lcas/blob/summer_school_2021/etc/images/popup.png).
 
