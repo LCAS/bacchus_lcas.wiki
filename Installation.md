@@ -16,7 +16,7 @@ mkdir -p ~/catkin_ws/
 ```bash
 cd ~/catkin_ws/
 git clone https://github.com/LCAS/bacchus_lcas.git src
-vcs import --input https://raw.githubusercontent.com/RobotnikAutomation/rbsherpa_sim/melodic-master/doc/rbsherpa_sim.repos  # Obtain the Robotnik modules
+vcs import --input https://raw.githubusercontent.com/RobotnikAutomation/rbvogui_sim/melodic-devel/repos/rbvogui_sim_devel.repos  # Obtain the Robotnik modules
 rosdep install --from-paths src --ignore-src -y
 sudo dpkg -i src/rbsherpa_common/libraries/*  # install the controllers, robotnik_msgs and components
 catkin build  # compile the workspace
