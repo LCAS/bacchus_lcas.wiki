@@ -12,7 +12,7 @@ Multiple robots are currently supported; they can be specified inside the launch
 roslaunch bacchus_gazebo vineyard_demo.launch robot_name:=rb_sherpa
 ```
 
-The model currently implemented are: `thorvald_001`, `rb_sherpa`, `rb_sherpa_one_arm`, `rb_sherpa_xl`, `rb_sherpa_xl_two_arms`.
+The model currently implemented are: `thorvald_001`, `rbvogui`, `rbvogui_one_arm`, `rbvogui_xl`, `rbvogui_xl_two_arms`.
 
 ## Manual teleoperation of thorvald (optional)  
 At this stage, you should be able to control manually the robot with the keyboard.
