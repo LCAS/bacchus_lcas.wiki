@@ -6,7 +6,7 @@ sudo apt-get install -y python3-vcstool python-catkin-tools
 ## 1 - Creating local workspace
 
 ```bash
-mkdir -p ~/catkin_ws/
+mkdir -p ~/catkin_ws/src
 ```
 
 ## 2 - Getting the code
