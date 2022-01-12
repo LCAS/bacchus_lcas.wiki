@@ -16,8 +16,9 @@ mkdir -p ~/catkin_ws/src
 ```bash
 cd ~/catkin_ws/src
 git clone https://github.com/LCAS/bacchus_lcas.git
+cd bacchus_lcas/
 git submodule update --init --recursive  # Pull the submodules
-cd ..
+cd ../..
 rosdep install --from-paths src --ignore-src -y
 catkin build  # compile the workspace
 ```
