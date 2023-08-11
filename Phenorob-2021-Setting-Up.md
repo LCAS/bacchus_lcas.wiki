@@ -38,7 +38,7 @@ Then, to run the image execute the following command:
 
 `sudo docker run --rm -p 6080:80 -e RESOLUTION=1920x1080 lcas.lincoln.ac.uk/lcas/bacchus_lcas:summer_school_2023`
 
-NOTE: to stop the running image container do `Control+C` in the terminal where the previous `docker run` command was executed. You may change the resolution to something that suits you.
+NOTE: to stop the running image container do `Control+C` in the terminal where the previous `docker run` command was executed. You may change the resolution to something that suits you. You may change the resolution to something that suits your setup better.
 
 Then, to access the virtual desktop, go to a web browser and type `localhost:6080`, you should see something like the image below.
 
