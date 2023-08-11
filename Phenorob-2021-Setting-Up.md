@@ -21,11 +21,14 @@ This command downloads a test image and runs it in a container. When the contain
 ## 2 - Get our Docker image
 Everything that is required to run our system including all dependencies is contained in our Docker image. 
 In order to get it, run the following command: (~7GB free disk space required)
+
+First, log into the L-CAS docker registry: `docker login lcas.lincoln.ac.uk`, use username `lcas` and password `lincoln`
+Then, to run the image execute the following command:
  
-`sudo docker pull sergimolina/phenorob_summer_school_2021:latest`
+`sudo docker pull lcas.lincoln.ac.uk/lcas/bacchus_lcas:summer_school_2023`
 
 NOTE: If you are interested to get the source code in the future, please check:
-https://github.com/LCAS/bacchus_lcas/tree/summer_school_2021
+https://github.com/LCAS/bacchus_lcas/tree/summer_school_2023
 
 
 ## 3 - Run the Docker image and access the virtual desktop
