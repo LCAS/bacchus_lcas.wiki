@@ -29,11 +29,13 @@ https://github.com/LCAS/bacchus_lcas/tree/summer_school_2021
 
 
 ## 3 - Run the Docker image and access the virtual desktop
-To run the image execute the following command:
 
-`sudo docker run --rm -p 6080:80 -e RESOLUTION=1280x720  sergimolina/phenorob_summer_school_2021:latest`
+First, log into the L-CAS docker registry: `docker login lcas.lincoln.ac.uk`, use username `lcas` and password `lincoln`
+Then, to run the image execute the following command:
 
-NOTE: to stop the running image container do `Control+C` in the terminal where the previous `docker run` comand was executed.
+`sudo docker run --rm -p 6080:80 -e RESOLUTION=1920x1080 lcas.lincoln.ac.uk/lcas/bacchus_lcas:summer_school_2023`
+
+NOTE: to stop the running image container do `Control+C` in the terminal where the previous `docker run` command was executed. You may change the resolution to something that suits you.
 
 Then, to access the virtual desktop, go to a web browser and type `localhost:6080`, you should see something like the image below.
 
