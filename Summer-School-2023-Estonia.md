@@ -2,7 +2,7 @@
 
 ## General Resources
 
-* Our Research Centre L-CAS: https://lcas.lincolnac.uk (also watch many research videos there)
+* Our Research Centre L-CAS: https://lcas.lincoln.ac.uk (also watch many research videos there)
 * Domain-independent Fast Downward planner
   * Planner website: https://www.fast-downward.org/
   * Web App for simple planning tasks: https://lcas.lincoln.ac.uk/fast-downward/
