@@ -10,6 +10,3 @@
 * [Setting up](https://github.com/LCAS/bacchus_lcas/wiki/Phenorob-2021-Setting-Up)
 * [Activities](https://github.com/LCAS/bacchus_lcas/wiki/Phenorob-2021-Activities)
 
-### [Estonian Summer School 2023](Summer-School-2023-Estonia)
-* [Setting up](https://github.com/LCAS/bacchus_lcas/wiki/Phenorob-2021-Setting-Up)
-* [Activities](https://github.com/LCAS/bacchus_lcas/wiki/Phenorob-2021-Activities)
