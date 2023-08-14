@@ -6,7 +6,7 @@
 * Domain-independent Fast Downward planner
   * Planner website: https://www.fast-downward.org/
   * Web App for simple planning tasks: https://lcas.lincoln.ac.uk/fast-downward/
-* Relevant publications mentioned (see https://lcas.lincoln.ac.uk/wp/publications/ for more)
+* Some relevant publications mentioned and referred to (see https://lcas.lincoln.ac.uk/wp/publications/ for more)
   * M. Hanheide, M. Göbelbecker, G. S. Horn, A. Pronobis, K. Sjöö, A. Aydemir, P. Jensfelt, C. Gretton, R. Dearden, M. Janicek, H. Zender, G. Kruijff, N. Hawes, and J. L. Wyatt, “Robot task planning and explanation in open and uncertain worlds,” Artificial intelligence, vol. 247, p. 119–150, 2017. [doi:10.1016/j.artint.2015.08.008](http://dx.doi.org/10.1016/j.artint.2015.08.008)
   * C. Dondrup and M. Hanheide, “Qualitative constraints for human-aware robot navigation using velocity costmaps,” in 2016 25th ieee international symposium on robot and human interactive communication (ro-man), 2016, p. 586–592. [doi:10.1109/ROMAN.2016.7745177](http://dx.doi.org/10.1109/ROMAN.2016.7745177)
   * P. Fentanes, T. Krajnik, M. Hanheide, and T. Duckett, “Persistent localization and life-long mapping in changing environments using the frequency map enhancement,” in Ieee/rsj international conference on intelligent robots ans systems (iros), 2016. [doi:10.1109/IROS.2016.7759671](http://dx.doi.org/10.1109/IROS.2016.7759671)
